@@ -1,7 +1,10 @@
-# Linux_Jedi Client v13.0
-Full integrated system for OMEGA-1.
-- Frontend: React/Tailwind
-- Backend: FastAPI (MCP Bridge)
-- Modules: Fleet, Missions
+# Linux_Jedi Client System
+## Architektura: Hybrid Debian 13/Ubuntu 24.04
+## Integration: MCP /mcp/omega_1
 
-Project imported via AI-Studio-Bridge.
+### Struktura:
+- /frontend (React + Tailwind + Vite)
+- /backend (FastAPI + MCP Client)
+- /modules (Fleet, Mission, Telemetry)
+
+### Status: [BUILD_INIT]
