@@ -1,9 +1,7 @@
-# Linux_Jedi Client Framework
-## Architecture
-- /frontend (React/Vite/Tailwind)
-- /backend (Python/FastAPI + MCP Integration)
-- /modules (System Core Extensions)
-- /scripts (Deployment & Sync)
+# Linux_Jedi Client v13.0
+Full integrated system for OMEGA-1.
+- Frontend: React/Tailwind
+- Backend: FastAPI (MCP Bridge)
+- Modules: Fleet, Missions
 
-## Status
-- Initializing Full System Scaffold...
+Project imported via AI-Studio-Bridge.
