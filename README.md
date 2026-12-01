@@ -1,5 +1,9 @@
-# Linux_Jedi Client System
-- System: Debian 13 / Ubuntu 24.04 Hybrid
-- Host: omega-master-vm (OMEGA-1)
-- Integration: MCP JSON-RPC 2.0 /mcp/omega_1
-- Status: Initialized
+# Linux_Jedi Client Framework
+## Architecture
+- /frontend (React/Vite/Tailwind)
+- /backend (Python/FastAPI + MCP Integration)
+- /modules (System Core Extensions)
+- /scripts (Deployment & Sync)
+
+## Status
+- Initializing Full System Scaffold...
